@@ -1,72 +1,912 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kanchipuram Gas Service</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" async defer></script>
-</head>
-<body>
-    <header>
-        <div class="hero">
-            <h1>Welcome to Kanchipuram Gas Service</h1>
-            <p>Your trusted partner in gas services.</p>
-            <a href="#contact" class="cta">Contact Us</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kanchipuram Rocket Stoves – Kanchipuram Gas Service</title>
+    <meta
+      name="description"
+      content="Shop heavy-duty Kanchipuram rocket stoves for hotels, catering, and bulk B2B orders. Get custom sizes, low-smoke burners, and fast quotes today."
+    />
+    <meta
+      name="keywords"
+      content="kanchipuram rocket stoves, rocket stove kanchipuram, commercial rocket stove tamil nadu, biomass rocket stove, heavy duty steel rocket stove, waste oil burner kanchipuram, catering rocket stove, bulk rocket stove supplier, kanchipuram gas service"
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="author" content="Kanchipuram Gas Service" />
+    <meta name="geo.region" content="IN-TN" />
+    <meta name="geo.placename" content="Kanchipuram" />
+    <meta name="geo.position" content="12.8342;79.7036" />
+    <meta name="ICBM" content="12.8342, 79.7036" />
+    <link rel="canonical" href="https://kanchipuram-gas-service.github.io/" />
+
+    <!-- OpenGraph Social Card -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:site_name" content="Kanchipuram Gas Service" />
+    <meta property="og:url" content="https://kanchipuram-gas-service.github.io/" />
+    <meta property="og:title" content="Kanchipuram Rocket Stoves – Kanchipuram Gas Service" />
+    <meta
+      property="og:description"
+      content="Shop heavy-duty Kanchipuram rocket stoves for hotels, catering, and bulk B2B orders. Get custom sizes, low-smoke burners, and fast quotes today."
+    />
+    <meta
+      property="og:image"
+      content="https://kanchipuram-gas-service.github.io/images/rocket-stove-b2b-solutions.png"
+    />
+    <meta property="og:image:alt" content="Kanchipuram Rocket Stoves B2B Solutions by Kanchipuram Gas Service" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kanchipuram Rocket Stoves – Kanchipuram Gas Service" />
+    <meta
+      name="twitter:description"
+      content="Shop heavy-duty Kanchipuram rocket stoves for hotels, catering, and bulk B2B orders. Get custom sizes, low-smoke burners, and fast quotes today."
+    />
+    <meta
+      name="twitter:image"
+      content="https://kanchipuram-gas-service.github.io/images/rocket-stove-b2b-solutions.png"
+    />
+
+    <!-- Structured Data: LocalBusiness, Products, FAQPage, Breadcrumbs -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "LocalBusiness",
+            "@id": "https://kanchipuram-gas-service.github.io/#business",
+            "name": "Kanchipuram Gas Service",
+            "alternateName": "Kanchipuram Rocket Stoves",
+            "description": "Manufacturer and supplier of commercial Kanchipuram rocket stoves, biomass and liquid-fuel burners, bulk B2B orders, and gas installation and maintenance services.",
+            "url": "https://kanchipuram-gas-service.github.io/",
+            "image": "https://kanchipuram-gas-service.github.io/images/rocket-stove-b2b-solutions.png",
+            "telephone": "+91-90922-13794",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Thiruvegamban St, Pillaiyarpalayam",
+              "addressLocality": "Kanchipuram",
+              "addressRegion": "TN",
+              "postalCode": "631501",
+              "addressCountry": "IN"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 12.8342,
+              "longitude": 79.7036
+            },
+            "areaServed": [
+              { "@type": "City", "name": "Kanchipuram" },
+              { "@type": "State", "name": "Tamil Nadu" },
+              { "@type": "Country", "name": "India" }
+            ],
+            "openingHoursSpecification": [
+              {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                "opens": "09:00",
+                "closes": "19:00"
+              }
+            ]
+          },
+          {
+            "@type": "ItemList",
+            "name": "Kanchipuram Rocket Stoves Product Lineup",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Heavy-Duty Commercial Frame Rocket Stove",
+                  "brand": { "@type": "Brand", "name": "Kanchipuram Gas Service" },
+                  "category": "Commercial Rocket Stoves",
+                  "material": "Thick-gauge Mild Steel",
+                  "description": "Welded square-tube frame Kanchipuram rocket stove built to hold large commercial catering vessels and stockpots with low smoke output.",
+                  "image": "https://kanchipuram-gas-service.github.io/images/commercial-frame-rocket-stove.png"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Side-Feed Biomass Rocket Stove",
+                  "brand": { "@type": "Brand", "name": "Kanchipuram Gas Service" },
+                  "category": "Biomass Rocket Stoves",
+                  "material": "Coated Carbon Steel",
+                  "description": "Insulated combustion chamber rocket stove with horizontal wood-feed chute for tea stalls, kitchens, and bulk export orders.",
+                  "image": "https://kanchipuram-gas-service.github.io/images/side-feed-biomass-rocket-stove.png"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Compact Cylindrical Burner (Twin Handle)",
+                  "brand": { "@type": "Brand", "name": "Kanchipuram Gas Service" },
+                  "category": "Liquid-Fuel Rocket Stoves",
+                  "material": "Heavy Seamless Steel",
+                  "description": "Portable twin-handle cylindrical burner stove built for outdoor catering and mobile food preparation.",
+                  "image": "https://kanchipuram-gas-service.github.io/images/twin-handle-cylindrical-burner.png"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Vertical High-Output Industrial Burner",
+                  "brand": { "@type": "Brand", "name": "Kanchipuram Gas Service" },
+                  "category": "Industrial Rocket Stoves",
+                  "material": "Industrial Steel and Brass Fittings",
+                  "description": "Extended vertical combustion cylinder with dual side piping for food processing units and high-heat workshops.",
+                  "image": "https://kanchipuram-gas-service.github.io/images/vertical-industrial-burner.png"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Compact Oil & Multi-Fuel Stove",
+                  "brand": { "@type": "Brand", "name": "Kanchipuram Gas Service" },
+                  "category": "Multi-Fuel Rocket Stoves",
+                  "material": "Powder-Coated Steel Shell",
+                  "description": "Compact multi-fuel rocket stove sized for daily boiling and frying in small restaurants, bakeries, and wholesale distribution.",
+                  "image": "https://kanchipuram-gas-service.github.io/images/compact-multi-fuel-stove.png"
+                }
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What types of Kanchipuram rocket stoves do you supply?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "We supply five main commercial models: Heavy-Duty Commercial Frame Stoves, Side-Feed Biomass Rocket Stoves, Twin-Handle Cylindrical Burners, Vertical High-Output Industrial Burners, and Compact Oil & Multi-Fuel Stoves."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I order custom sizes for hotel or marriage-hall vessels?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Frame height, vessel ring diameter, steel gauge, and feed chute length can be custom-welded to match your commercial stockpots and kitchen layout."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which fuels work with Kanchipuram rocket stoves?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Depending on the model, our stoves support firewood, dry biomass sticks, waste oil, and multi-fuel liquid feeds, engineered for strong upward flame and reduced smoke."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you accept bulk orders and ship outside Kanchipuram?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. We offer tiered bulk pricing starting at 5, 10, and 25+ units for caterers, restaurants, food processors, and wholesale export buyers across Tamil Nadu and India."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do you provide gas installation and maintenance services?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Alongside rocket stove fabrication, Kanchipuram Gas Service provides commercial and domestic gas installation, leak inspection, burner cleaning, and routine maintenance across Kanchipuram."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does the quote request form work without a database?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Your inquiry is saved locally inside your own browser so you can review, copy, email, or print a clean quote summary directly to share with our team."
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Kanchipuram Rocket Stoves",
+                "item": "https://kanchipuram-gas-service.github.io/"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to content</a>
+
+    <!-- Top Navigation Bar (3-zone contract) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark">Kanchipuram Gas Service</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#products" class="nav-link">Stoves</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#estimator" class="nav-link">Bulk Orders</a>
+          <a href="#faq" class="nav-link">FAQ</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary">Request Quote</a>
+          <button
+            type="button"
+            id="mobileMenuBtn"
+            class="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
         </div>
+      </div>
+
+      <div id="mobileDrawer" class="mobile-drawer" role="region" aria-label="Mobile navigation">
+        <nav class="mobile-drawer-nav">
+          <a href="#products" class="mobile-nav-link">Stoves</a>
+          <a href="#services" class="mobile-nav-link">Services</a>
+          <a href="#estimator" class="mobile-nav-link">Bulk Orders</a>
+          <a href="#faq" class="mobile-nav-link">FAQ</a>
+          <a href="#contact" class="mobile-nav-link">Contact</a>
+        </nav>
+        <a href="#contact" class="btn btn-primary">Request Quote</a>
+      </div>
     </header>
-    
-    <section id="services" class="services-grid">
-        <h2>Our Services</h2>
-        <div class="service">
-            <h3>Installation Services</h3>
-            <p>Expert gas installation for all needs.</p>
+
+    <main id="main">
+      <!-- Hero Section -->
+      <section id="top" class="hero">
+        <div class="container">
+          <div class="hero-split">
+            <div class="hero-copy">
+              <p class="eyebrow">Kanchipuram, Tamil Nadu · Direct Commercial &amp; B2B Supply</p>
+              <h1 class="hero-title">
+                Kanchipuram Rocket Stoves <span>Built for Business.</span>
+              </h1>
+              <p class="hero-desc">
+                Heavy-duty steel rocket stoves, low-smoke biomass and liquid-fuel burners, and dependable gas installation and maintenance from Kanchipuram Gas Service — built for hotels, catering kitchens, food processors, and bulk export buyers.
+              </p>
+              <div class="hero-cta-row">
+                <a href="#contact" class="btn btn-primary">Request Bulk Quote</a>
+                <a href="#products" class="btn btn-secondary-dark">Browse Stove Models</a>
+              </div>
+            </div>
+
+            <div class="hero-media">
+              <img
+                src="images/commercial-frame-rocket-stove.png"
+                alt="Heavy-duty commercial frame Kanchipuram rocket stove burning with a focused high-heat flame"
+                fetchpriority="high"
+                referrerpolicy="no-referrer"
+                data-fallback-title="Kanchipuram Commercial Frame Rocket Stove"
+              />
+              <div class="hero-media-caption">
+                <span>Commercial Frame Rocket Stove Series</span>
+                <span class="tabular">Custom sizes available</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="highlights-strip" aria-label="Core advantages">
+            <div class="highlight-item">
+              <span class="highlight-value">High Efficiency</span>
+              <span class="highlight-label">Focused upward flame for faster heating and lower daily fuel use.</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-value">Durable Steel Body</span>
+              <span class="highlight-label">Thick-gauge welded frames made for continuous commercial cooking.</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-value">Low Emissions</span>
+              <span class="highlight-label">Strong airflow geometry promotes cleaner combustion with less smoke.</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-value">10+ Years Experience</span>
+              <span class="highlight-label">Trusted gas installation, repair, and stove supply in Kanchipuram.</span>
+            </div>
+          </div>
         </div>
-        <div class="service">
-            <h3>Maintenance</h3>
-            <p>Regular maintenance for safe gas usage.</p>
+      </section>
+
+      <!-- Product Lineup -->
+      <section id="products" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow eyebrow-light">Product Lineup</p>
+              <h2 class="section-title">Commercial Kanchipuram Rocket Stoves</h2>
+              <p class="section-subtitle">
+                Search, filter by build type, or select up to 3 models to compare specifications side by side before requesting a quote.
+              </p>
+            </div>
+          </div>
+
+          <div class="catalog-toolbar">
+            <div id="filterBar" class="filter-bar" role="group" aria-label="Filter stove models">
+              <button type="button" class="filter-tab is-active" data-filter="all" aria-pressed="true">
+                All Models
+              </button>
+              <button type="button" class="filter-tab" data-filter="commercial-frame" aria-pressed="false">
+                Frame Stand
+              </button>
+              <button type="button" class="filter-tab" data-filter="side-feed" aria-pressed="false">
+                Side-Feed
+              </button>
+              <button type="button" class="filter-tab" data-filter="liquid-fuel" aria-pressed="false">
+                Liquid-Fuel
+              </button>
+            </div>
+
+            <div class="search-wrap">
+              <label for="productSearch" class="sr-only">Search rocket stove models</label>
+              <input
+                id="productSearch"
+                type="search"
+                class="search-input"
+                placeholder="Search by fuel, size, or use (e.g. oil, catering)..."
+              />
+            </div>
+          </div>
+
+          <div id="compareStrip" class="compare-strip" hidden aria-live="polite">
+            <span id="compareCountText">0 models selected for comparison</span>
+            <div class="compare-strip-actions">
+              <button type="button" id="openCompareBtn" class="btn btn-primary btn-sm">
+                Compare Side by Side
+              </button>
+              <button type="button" id="clearCompareBtn" class="text-btn">
+                Clear
+              </button>
+            </div>
+          </div>
+
+          <div id="productGrid" class="product-grid" aria-live="polite"></div>
+
+          <div id="emptyResults" class="empty-state" hidden>
+            <p>No stove models match your search.</p>
+            <button type="button" id="resetFiltersBtn" class="btn btn-secondary-light btn-sm">
+              Show All Models
+            </button>
+          </div>
         </div>
-        <!-- Add more services as needed -->
-    </section>
+      </section>
 
-    <section id="experience">
-        <h2>Why Choose Us?</h2>
-        <p>With over 10 years of experience...</p>
-        <!-- More experience highlights -->
-    </section>
+      <!-- Services & B2B Overview -->
+      <section id="services" class="section section-white">
+        <div class="container">
+          <div class="services-layout reveal">
+            <div>
+              <p class="eyebrow eyebrow-light">Our Services</p>
+              <h2 class="section-title">Gas Services &amp; Custom Stove Fabrication</h2>
+              <p class="section-subtitle">
+                Practical end-to-end support from custom rocket stove welding to safe on-site gas installation and maintenance in Kanchipuram.
+              </p>
 
-    <section id="testimonials">
-        <h2>What Our Customers Say</h2>
-        <blockquote>
-            <p>"Best gas service in town!"</p>
-            <cite>- Happy Customer</cite>
-        </blockquote>
-        <!-- More testimonials -->
-    </section>
+              <div class="services-list" style="margin-top: 28px">
+                <div class="service-row">
+                  <span class="service-num">01</span>
+                  <div>
+                    <h3 class="service-title">Gas Installation Services</h3>
+                    <p class="service-desc">
+                      Safe, neat gas piping and stove installation for commercial kitchens, hotels, and domestic setups across Kanchipuram.
+                    </p>
+                  </div>
+                </div>
+                <div class="service-row">
+                  <span class="service-num">02</span>
+                  <div>
+                    <h3 class="service-title">Preventive Maintenance &amp; Repair</h3>
+                    <p class="service-desc">
+                      Routine burner cleaning, valve checks, leak inspections, and replacement fittings to keep equipment running safely.
+                    </p>
+                  </div>
+                </div>
+                <div class="service-row">
+                  <span class="service-num">03</span>
+                  <div>
+                    <h3 class="service-title">Custom-Sized Rocket Stove Fabrication</h3>
+                    <p class="service-desc">
+                      Tailored vessel rings, frame heights, and fuel-feed chutes welded to match your stockpots and kitchen layout.
+                    </p>
+                  </div>
+                </div>
+                <div class="service-row">
+                  <span class="service-num">04</span>
+                  <div>
+                    <h3 class="service-title">Bulk Supply &amp; Export Packing</h3>
+                    <p class="service-desc">
+                      Consistent repeat batches for caterers, distributors, and wholesale export partners across Tamil Nadu and India.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-    <section id="contact">
-        <h2>Get in Touch</h2>
-        <p>Phone: (123) 456-7890</p>
-        <p>Address: 123 Kanchipuram St, Kanchipuram, TN, 600001</p>
-        <div id="map"></div>
-    </section>
-    
-    <footer>
-        <p>&copy; 2026 Kanchipuram Gas Service. All rights reserved.</p>
+            <div class="poster-frame">
+              <img
+                src="images/rocket-stove-b2b-solutions.png"
+                alt="Kanchipuram rocket stove B2B solutions overview for restaurants, food processing, catering, and export"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+                data-fallback-title="Rocket Stove B2B Solutions"
+              />
+              <div class="poster-caption">
+                Kanchipuram Rocket Stoves — High efficiency, durable steel body, low emissions, and easy maintenance.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bulk Order Estimator -->
+      <section id="estimator" class="section section-dark">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow">Bulk Order Planner</p>
+              <h2 class="section-title">Plan Your Bulk Rocket Stove Order</h2>
+              <p class="section-subtitle">
+                Pick a quick preset or customize model, quantity, and sizing to preview your order tier and lead time before requesting a quote.
+              </p>
+            </div>
+          </div>
+
+          <div class="preset-row" role="group" aria-label="Quick quantity presets">
+            <button type="button" class="preset-btn" data-preset-qty="2" data-preset-sector="Restaurant / Hotel">
+              Small Kitchen · 2 units
+            </button>
+            <button type="button" class="preset-btn is-active" data-preset-qty="10" data-preset-sector="Catering Service">
+              Caterer Pack · 10 units
+            </button>
+            <button type="button" class="preset-btn" data-preset-qty="25" data-preset-sector="Export / Wholesale">
+              Distributor · 25 units
+            </button>
+            <button type="button" class="preset-btn" data-preset-qty="50" data-preset-sector="Export / Wholesale">
+              Export Batch · 50 units
+            </button>
+          </div>
+
+          <div class="estimator-grid reveal">
+            <div class="estimator-panel">
+              <div class="form-grid">
+                <div class="field field-full">
+                  <label for="estModel">Select Stove Model</label>
+                  <select id="estModel"></select>
+                </div>
+
+                <div class="field field-full">
+                  <label for="estQty">Quantity Needed</label>
+                  <div class="range-wrap">
+                    <input id="estQty" type="range" min="1" max="50" value="10" />
+                    <span id="estQtyLabel" class="range-badge tabular">10 units</span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="estSector">Business Type</label>
+                  <select id="estSector">
+                    <option value="Restaurant / Hotel">Restaurant / Hotel</option>
+                    <option value="Catering Service" selected>Catering Service</option>
+                    <option value="Food Processing Unit">Food Processing Unit</option>
+                    <option value="Export / Wholesale">Export / Wholesale</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="estCustom">Sizing Preference</label>
+                  <select id="estCustom">
+                    <option value="Standard size">Standard size</option>
+                    <option value="Heavy-duty tall frame">Heavy-duty tall frame</option>
+                    <option value="Custom vessel diameter">Custom vessel diameter</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="estimator-panel">
+              <div class="summary-list" aria-live="polite">
+                <div class="summary-row">
+                  <span class="summary-key">Selected Model</span>
+                  <span id="sumModel" class="summary-value">Heavy-Duty Commercial Frame Stove</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-key">Pricing Tier</span>
+                  <span id="sumTier" class="summary-value summary-highlight">Bulk Commercial Tier</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-key">Est. Lead Time</span>
+                  <span id="sumLead" class="summary-value tabular">7 – 10 business days</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-key">Intended Use</span>
+                  <span id="sumSector" class="summary-value">Catering Service</span>
+                </div>
+                <div class="summary-row">
+                  <span class="summary-key">Specification</span>
+                  <span id="sumSize" class="summary-value">Standard size</span>
+                </div>
+              </div>
+
+              <p class="estimator-note">
+                Exact pricing depends on steel thickness, finish, and delivery destination. Transfer this plan directly into the quote form below.
+              </p>
+              <button type="button" id="estTransferBtn" class="btn btn-primary" style="width: 100%">
+                Use This Plan in Quote Form
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Industries & Testimonials -->
+      <section id="applications" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow eyebrow-light">Ideal For</p>
+              <h2 class="section-title">Built for High-Output Kitchens &amp; Supply Partners</h2>
+              <p class="section-subtitle">
+                Engineered for long daily cooking hours with straightforward cleaning and durable steel construction.
+              </p>
+            </div>
+          </div>
+
+          <div class="industries-grid reveal">
+            <div class="industry-cell">
+              <h3>Restaurants &amp; Hotels</h3>
+              <p>Fast boil times and sturdy frames built to carry large daily curry and rice vessels.</p>
+            </div>
+            <div class="industry-cell">
+              <h3>Food Processing</h3>
+              <p>Steady thermal output for boiling, roasting, and continuous batch preparation lines.</p>
+            </div>
+            <div class="industry-cell">
+              <h3>Catering Services</h3>
+              <p>Portable handle models and rugged stands that travel reliably between event venues.</p>
+            </div>
+            <div class="industry-cell">
+              <h3>Export &amp; Supply</h3>
+              <p>Consistent dimensions and bulk fabrication ready for wholesale distribution orders.</p>
+            </div>
+          </div>
+
+          <div class="testimonials-row reveal">
+            <blockquote class="quote-card">
+              <p>
+                &ldquo;Best gas service in town! Their team handled our installation promptly and the stoves run cleanly through every busy weekend service.&rdquo;
+              </p>
+              <footer>
+                <strong>Happy Customer</strong> · Kanchipuram
+              </footer>
+            </blockquote>
+            <blockquote class="quote-card">
+              <p>
+                &ldquo;Solid steel fabrication and dependable flame output. We ordered multiple Kanchipuram rocket stoves for outdoor catering and maintenance has been minimal.&rdquo;
+              </p>
+              <footer>
+                <strong>Commercial Catering Partner</strong> · Tamil Nadu
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- Frequently Asked Questions (Matches FAQPage JSON-LD) -->
+      <section id="faq" class="section section-white">
+        <div class="container">
+          <div class="faq-layout reveal">
+            <div>
+              <p class="eyebrow eyebrow-light">Common Questions</p>
+              <h2 class="section-title">Kanchipuram Rocket Stoves FAQ</h2>
+              <p class="section-subtitle">
+                Quick answers on stove models, fuels, custom fabrication, bulk pricing, and local gas service in Kanchipuram.
+              </p>
+            </div>
+
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary class="faq-question">What types of Kanchipuram rocket stoves do you supply?</summary>
+                <p class="faq-answer">
+                  We supply five main commercial models: Heavy-Duty Commercial Frame Stoves, Side-Feed Biomass Rocket Stoves, Twin-Handle Cylindrical Burners, Vertical High-Output Industrial Burners, and Compact Oil &amp; Multi-Fuel Stoves.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Can I order custom sizes for hotel or marriage-hall vessels?</summary>
+                <p class="faq-answer">
+                  Yes. Frame height, vessel ring diameter, steel gauge, and feed chute length can be custom-welded to match your commercial stockpots and kitchen layout.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Which fuels work with Kanchipuram rocket stoves?</summary>
+                <p class="faq-answer">
+                  Depending on the model, our stoves support firewood, dry biomass sticks, waste oil, and multi-fuel liquid feeds, engineered for strong upward flame and reduced smoke.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Do you accept bulk orders and ship outside Kanchipuram?</summary>
+                <p class="faq-answer">
+                  Yes. We offer tiered bulk pricing starting at 5, 10, and 25+ units for caterers, restaurants, food processors, and wholesale export buyers across Tamil Nadu and India.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">Do you provide gas installation and maintenance services?</summary>
+                <p class="faq-answer">
+                  Yes. Alongside rocket stove fabrication, Kanchipuram Gas Service provides commercial and domestic gas installation, leak inspection, burner cleaning, and routine maintenance across Kanchipuram.
+                </p>
+              </details>
+              <details class="faq-item">
+                <summary class="faq-question">How does the quote request form work without a database?</summary>
+                <p class="faq-answer">
+                  Your inquiry is saved locally inside your own browser so you can review, copy, email, or print a clean quote summary directly to share with our team.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Quote Request (Client-side, no DB) -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <p class="eyebrow eyebrow-light">Get in Touch</p>
+              <h2 class="section-title">Request a Quote or Schedule Service</h2>
+              <p class="section-subtitle">
+                Fill in your requirement to save it locally in this browser, copy the summary, open a pre-filled email, or print a quote sheet — no database required.
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-layout">
+            <div class="form-card">
+              <h3 class="form-card-title">Quote &amp; Service Form</h3>
+              <p class="form-card-subtitle">Fields marked with * are required.</p>
+
+              <form id="quoteForm" novalidate>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="quoteName">Full Name *</label>
+                    <input id="quoteName" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+                    <span id="errName" class="field-error" aria-live="polite"></span>
+                  </div>
+
+                  <div class="field">
+                    <label for="quoteBusiness">Business / Organization</label>
+                    <input id="quoteBusiness" name="business" type="text" autocomplete="organization" placeholder="Hotel, caterer, or distributor" />
+                  </div>
+
+                  <div class="field">
+                    <label for="quotePhone">Phone / WhatsApp *</label>
+                    <input id="quotePhone" name="phone" type="tel" autocomplete="tel" placeholder="e.g. +91 98765 43210" required />
+                    <span id="errContact" class="field-error" aria-live="polite"></span>
+                  </div>
+
+                  <div class="field">
+                    <label for="quoteEmail">Email Address</label>
+                    <input id="quoteEmail" name="email" type="email" autocomplete="email" placeholder="you@business.com" />
+                    <span id="errEmail" class="field-error" aria-live="polite"></span>
+                  </div>
+
+                  <div class="field">
+                    <label for="quoteModel">Product or Service</label>
+                    <select id="quoteModel" name="model"></select>
+                  </div>
+
+                  <div class="field">
+                    <label for="quoteQty">Quantity *</label>
+                    <input id="quoteQty" name="qty" type="number" min="1" max="500" value="1" required class="tabular" />
+                    <span id="errQty" class="field-error" aria-live="polite"></span>
+                  </div>
+
+                  <div class="field field-full">
+                    <label for="quoteMessage">Requirements &amp; Notes</label>
+                    <textarea id="quoteMessage" name="message" placeholder="Share vessel size, fuel preference, delivery city, or service timing..."></textarea>
+                  </div>
+                </div>
+
+                <div class="form-submit-row">
+                  <button type="submit" class="btn btn-primary">Save &amp; Prepare Inquiry</button>
+                  <button type="button" id="printQuoteBtn" class="btn btn-secondary-light">Print Page</button>
+                </div>
+
+                <div id="formFeedback" class="form-feedback" hidden role="status" aria-live="polite"></div>
+              </form>
+
+              <div id="savedInquiries" class="saved-inquiries" hidden>
+                <div class="saved-header">
+                  <h3>Saved Inquiries (This Browser)</h3>
+                  <button type="button" id="clearSavedBtn" class="text-btn">Clear all</button>
+                </div>
+                <div id="savedInquiriesList"></div>
+              </div>
+            </div>
+
+            <aside class="contact-aside">
+              <div class="info-card">
+                <div class="info-row">
+                  <div class="info-label">Phone / WhatsApp</div>
+                  <div class="info-value tabular" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+                    <a href="tel:+919092213794">+91 90922 13794</a>
+                    <a
+                      class="map-link"
+                      href="https://wa.me/919092213794?text=Hello%20Kanchipuram%20Gas%20Service%2C%20I%20would%20like%20a%20quote%20for%20rocket%20stoves."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Chat on WhatsApp
+                    </a>
+                  </div>
+                </div>
+                <div class="info-row">
+                  <div class="info-label">Address</div>
+                  <div class="info-value">
+                    Thiruvegamban St, Pillaiyarpalayam, Kanchipuram, Tamil Nadu 631501
+                  </div>
+                </div>
+                <div class="info-row">
+                  <div class="info-label">Service Coverage</div>
+                  <div class="info-value">
+                    Pillaiyarpalayam, Kanchipuram &amp; Tamil Nadu · Bulk supply dispatch across India
+                  </div>
+                </div>
+                <div class="info-row">
+                  <div class="info-label">Business Hours</div>
+                  <div class="info-value tabular">Mon – Sat · 9:00 AM – 7:00 PM</div>
+                </div>
+              </div>
+
+              <div class="map-card">
+                <iframe
+                  class="map-frame"
+                  title="Map showing Kanchipuram Gas Service in Pillaiyarpalayam, Kanchipuram, Tamil Nadu"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  src="https://www.openstreetmap.org/export/embed.html?bbox=79.6836%2C12.8192%2C79.7236%2C12.8492&amp;layer=mapnik&amp;marker=12.8342%2C79.7036"
+                ></iframe>
+                <div class="map-footer">
+                  <span>Pillaiyarpalayam, Kanchipuram</span>
+                  <a
+                    class="map-link"
+                    href="https://www.google.com/maps/search/?api=1&amp;query=Thiruvegamban+St,+Pillaiyarpalayam,+Kanchipuram,+Tamil+Nadu+631501"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Get Directions
+                  </a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Product Spec Modal -->
+    <div id="productModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-dialog">
+        <div class="modal-media">
+          <img id="modalImg" src="" alt="" referrerpolicy="no-referrer" />
+        </div>
+        <div class="modal-content">
+          <div class="modal-top">
+            <div>
+              <p id="modalMeta" class="meta-line"></p>
+              <h2 id="modalTitle" class="modal-title"></h2>
+            </div>
+            <button type="button" id="modalClose" class="modal-close" aria-label="Close specifications modal">
+              &times;
+            </button>
+          </div>
+          <p id="modalDesc" class="modal-desc"></p>
+          <table class="modal-spec-table" aria-label="Product specifications">
+            <tbody id="modalSpecs"></tbody>
+          </table>
+          <div class="modal-actions">
+            <button type="button" id="modalQuoteBtn" class="btn btn-primary">
+              Request Quote for This Model
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Side-by-Side Comparison Modal -->
+    <div id="compareModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+      <div class="modal-dialog modal-dialog-wide">
+        <div class="modal-content">
+          <div class="modal-top">
+            <div>
+              <p class="meta-line">Side-by-Side Comparison</p>
+              <h2 id="compareTitle" class="modal-title">Compare Selected Rocket Stoves</h2>
+            </div>
+            <button type="button" id="compareClose" class="modal-close" aria-label="Close comparison modal">
+              &times;
+            </button>
+          </div>
+          <div class="compare-table-wrap">
+            <table id="compareTable" class="compare-table" aria-label="Model comparison table"></table>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top" hidden>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15" />
+      </svg>
+    </button>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <p class="footer-brand">Kanchipuram Gas Service</p>
+            <p class="footer-desc">
+              Heavy-duty Kanchipuram rocket stoves, liquid-fuel burners, bulk B2B supply, and dependable gas installation and maintenance services.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Navigation</h3>
+            <ul class="footer-links">
+              <li><a href="#products">Stoves</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#estimator">Bulk Orders</a></li>
+              <li><a href="#faq">FAQ</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Contact</h3>
+            <ul class="footer-links">
+              <li class="tabular"><a href="tel:+919092213794">+91 90922 13794</a></li>
+              <li>Thiruvegamban St, Pillaiyarpalayam</li>
+              <li>Kanchipuram, TN 631501</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; <span id="year">2026</span> Kanchipuram Gas Service. All rights reserved.</span>
+          <span>Kanchipuram Rocket Stoves · No database required</span>
+        </div>
+      </div>
     </footer>
 
-    <script>
-        function initMap() {
-            const location = { lat: 12.3456, lng: 78.9012 }; // Use actual coordinates
-            const map = new google.maps.Map(document.getElementById("map"), {
-                zoom: 15,
-                center: location,
-            });
-            const marker = new google.maps.Marker({
-                position: location,
-                map: map,
-            });
-        }
-    </script>
-</body>
+    <script src="app.js" defer></script>
+  </body>
 </html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kanchipuram-gas-service.github.io/sitemap.xml

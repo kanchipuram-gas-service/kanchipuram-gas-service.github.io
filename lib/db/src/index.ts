@@ -1,16 +1,34 @@
-import { drizzle } from "drizzle-orm/node-postgres";
+import { drizzle, type NodePgDatabase } from "drizzle-orm/node-postgres";
 import pg from "pg";
 import * as schema from "./schema";
 
 const { Pool } = pg;
 
-if (!process.env.DATABASE_URL) {
-  throw new Error(
-    "DATABASE_URL must be set. Did you forget to provision a database?",
-  );
-}
+export let pool: pg.Pool | null = null;
+export let db: NodePgDatabase<typeof schema>;
 
-export const pool = new Pool({ connectionString: process.env.DATABASE_URL });
-export const db = drizzle(pool, { schema });
+try {
+  if (!process.env.DATABASE_URL) {
+    throw new Error("DATABASE_URL is not set");
+  }
+  pool = new Pool({ connectionString: process.env.DATABASE_URL });
+  db = drizzle(pool, { schema });
+} catch {
+  console.warn("[AI Studio] Database not connected — using mock");
+  const noOp = {
+    findMany: async () => [],
+    findFirst: async () => null,
+    findUnique: async () => null,
+    create: async (d?: { data?: Record<string, unknown> }) => d?.data ?? {},
+    update: async (d?: { data?: Record<string, unknown> }) => d?.data ?? {},
+    delete: async () => ({}),
+  };
+  db = new Proxy({} as NodePgDatabase<typeof schema>, {
+    get: (_, prop) =>
+      prop === "query"
+        ? new Proxy({}, { get: () => noOp })
+        : async () => [],
+  });
+}
 
 export * from "./schema";
